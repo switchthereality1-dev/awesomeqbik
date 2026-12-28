@@ -1,0 +1,9 @@
+{
+  "name": "AWESOME QBIK VR",
+  "short_name": "QBIK VR",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "orientation": "landscape"
+}
